@@ -159,7 +159,7 @@ final class ScreenSearch {
          String q = this.query.toString();
          float tw = dev.purxiy.gfx.font.FontInterRegular.MEDIUM.measure(q, 16.0F, 0.0F);
          if (q.isEmpty()) {
-            c.text(dev.purxiy.gfx.font.FontInterRegular.MEDIUM, "Search modules…", textX, cy, 16.0F, dev.purxiy.ui.theme.ThemePalette.TEXT_3, dev.purxiy.gfx.font.FontMode2.LEFT, dev.purxiy.gfx.font.FontMode.MIDDLE);
+            c.text(dev.purxiy.gfx.font.FontInterRegular.MEDIUM, "SrcedByLunex", textX, cy, 16.0F, dev.purxiy.ui.theme.ThemePalette.TEXT_3, dev.purxiy.gfx.font.FontMode2.LEFT, dev.purxiy.gfx.font.FontMode.MIDDLE);
          } else {
             I18n.pause();
             c.text(dev.purxiy.gfx.font.FontInterRegular.MEDIUM, q, textX, cy, 16.0F, dev.purxiy.ui.theme.ThemePalette.TEXT, dev.purxiy.gfx.font.FontMode2.LEFT, dev.purxiy.gfx.font.FontMode.MIDDLE);

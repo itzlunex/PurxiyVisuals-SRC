@@ -514,61 +514,16 @@ public final class MistMirrorCapture {
       G = var20 + (var24 - G) * var10;
       MistHelper_R var12 = dev.purxiy.features.mist.MistHelper_R.byName(var8.P.get());
       int[] var13 = new int[]{var12.N, var12.h, var12.I, var12.U, var12.p};
-      int var14 = 0;
 
-      while (true) {
-         if (var14 < 5) {
-            var10000 = ((var7) != 0);
-            if (var3 >= 1L) {
-               if (var7 != 0) {
-                  break;
-               }
-
-               var10000 = (((byte)0) != 0);
-            }
-
-            int var15 = ((var10000) ? 1 : 0);
-
-            label85: {
-               while (true) {
-                  if (var15 < 3) {
-                     var10000 = ((var13[var14]) != 0);
-                     if (var3 <= 0L) {
-                        break label85;
-                     }
-
-                     float var16 = dev.purxiy.features.mist.MistHelper_R.channel(var10000 ? 1 : 0, var15);
-                     if (var7 != 0) {
-                        break;
-                     }
-
-                     T[var14 * 3 + var15] = T[var14 * 3 + var15] + (var16 - T[var14 * 3 + var15]) * var11;
-                     var15++;
-                     if (var7 == 0) {
-                        continue;
-                     }
-                  }
-
-                  if (var3 >= 0L) {
-                     var14++;
-                  }
-                  break;
-               }
-
-               var10000 = ((var7) != 0);
-            }
-
-            if (!var10000) {
-               continue;
-            }
+      for (int var14 = 0; var14 < 5; var14++) {
+         for (int var15 = 0; var15 < 3; var15++) {
+            float var16 = dev.purxiy.features.mist.MistHelper_R.channel(var13[var14], var15);
+            T[var14 * 3 + var15] = T[var14 * 3 + var15] + (var16 - T[var14 * 3 + var15]) * var11;
          }
-
-         if (var3 > 0L) {
-            C = S * (t ? 0.5F : 1.0F);
-            J = S;
-         }
-         break;
       }
+
+      C = S * (t ? 0.5F : 1.0F);
+      J = S;
    }
 
    private static void L(float var0) {
