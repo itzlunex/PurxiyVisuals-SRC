@@ -997,7 +997,8 @@ public final class NametagsPreviewHud {
                         break label254;
                      }
 
-                     var50 = (List<NametagsPreviewHud.Inner_n>)(Object)M.removeLast();
+                     var51 = (NametagsPreviewHud.Inner_n)M.removeLast();
+                     break label254;
                   }
 
                   var51 = (NametagsPreviewHud.Inner_n)(Object)var50;
