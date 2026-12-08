@@ -242,7 +242,7 @@ public final class ClickGuiScreen extends class_437 {
 
    private void searchButton(UiCanvas f, dev.purxiy.gfx.GfxAlphaDepth c, float open) {
       float w = c.width();
-      String label = "Search";
+      String label = "SrcedByLunex";
       float tw = c.textWidth(dev.purxiy.gfx.font.FontInterRegular.MEDIUM, label, 12.5F);
       this.searchH = 36.0F;
       this.searchW = 38.0F + tw + 10.0F + 24.0F + 8.0F;
